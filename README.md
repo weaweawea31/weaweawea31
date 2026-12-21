@@ -5,7 +5,7 @@
 
 # DJDK2
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=BBBBBB&center=true&vCenter=true&width=480&lines=Builder.;Creator.;Always+shipping+something+new." alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=BBBBBB&center=true&vCenter=true&width=480&lines=KING.;Creator.;Always+shipping+something+new." alt="Typing animation" />
 
 <br/>
 
