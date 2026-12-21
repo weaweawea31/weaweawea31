@@ -27,10 +27,10 @@ DJDK2
 Building cool things, one commit at a time.
 ```
 
-- 🔭 Currently working on: **your project here**
-- 🌱 Currently learning: **your topic here**
-- 💬 Ask me about: **your favorite topics**
-- ⚡ Fun fact: **something about you**
+- 🔭 Currently working on: **Intela**
+- 🌱 Currently learning: **JS And swift and luau**
+- 💬 Ask me about: **wAnything**
+- ⚡ Fun fact: **I am a youtube Content Creator**
 
 ---
 
