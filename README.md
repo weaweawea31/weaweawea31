@@ -36,14 +36,16 @@
 - 💬 Ask me about: **your favorite topics**
 - ⚡ Fun fact: **something about you**
  
-<img src="assets/divider.svg" width="100%" alt="divider" />
+<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/82638f8d-4571-4e18-a4a8-639b81fa999c" />
+
  
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack" />
  
 <br/><br/>
  
-<img src="assets/techs.svg" width="100%" alt="Scrolling tech stack" />
+<img width="1000" height="70" alt="techs" src="https://github.com/user-attachments/assets/11a85dd8-77b4-40b4-80c3-2d85dc1f0f3c" />
+
  
 <br/>
  
@@ -56,27 +58,29 @@
  
 </div>
  
-<img src="assets/divider.svg" width="100%" alt="divider" />
+<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/175c5e3d-2936-4218-976f-4c1b1f681680" />
+
  
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%93%8A+GitHub+Stats" alt="GitHub Stats" />
  
 <br/><br/>
  
-<img src="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff&hide_border=true&border_radius=10" alt="GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&bg_color=000000&title_color=ffffff&text_color=ffffff&hide_border=true&border_radius=10" alt="Top languages" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=weaweawea31&show_icons=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff&hide_border=true&border_radius=10" alt="GitHub stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=weaweawea31&layout=compact&bg_color=000000&title_color=ffffff&text_color=ffffff&hide_border=true&border_radius=10" alt="Top languages" height="170" />
  
 <br/>
  
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=aaaaaa&dates=aaaaaa&stroke=444444&border=000000" alt="Streak stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=weaweawea31&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=aaaaaa&dates=aaaaaa&stroke=444444&border=000000" alt="Streak stats" />
  
 <br/>
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&title_color=ffffff" alt="Activity graph" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=weaweawea31&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&title_color=ffffff" alt="Activity graph" width="95%" />
  
 </div>
  
-<img src="assets/divider.svg" width="100%" alt="divider" />
+<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/c8ad49f7-2054-433c-a264-d090ee432264" />
+
  
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=450&height=45&lines=%F0%9F%9A%80+Featured+Projects" alt="Featured Projects" />
@@ -90,7 +94,7 @@
 | **Project Two** | A short description of what it does | [View](#) |
 | **Project Three** | A short description of what it does | [View](#) |
  
-<img src="assets/divider.svg" width="100%" alt="divider" />
+<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/2b4c47f4-eed2-4c09-8e20-da6669b5ac53" />
  
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%93%AB+Let's+Connect" alt="Let's Connect" />
@@ -104,6 +108,6 @@
  
 <br/>
  
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<img width="1000" height="140" alt="footer" src="https://github.com/user-attachments/assets/7cdbed89-3920-4e52-8a61-859cdf4099e0" />
  
 </div>
