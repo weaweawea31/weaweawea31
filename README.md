@@ -31,10 +31,10 @@
  
 <br/>
  
-- 🔭 Currently working on: **your project here**
-- 🌱 Currently learning: **your topic here**
-- 💬 Ask me about: **your favorite topics**
-- ⚡ Fun fact: **something about you**
+- 🔭 Currently working on: **Intela**
+- 🌱 Currently learning: **Python, Luau, JavaScript, and Swift**
+- 💬 Ask me about: **Anything**
+- ⚡ Fun fact: **I have a youtube channel**
  
 <img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/82638f8d-4571-4e18-a4a8-639b81fa999c" />
 
@@ -90,7 +90,7 @@
  
 | Project | Description | Link |
 | :------ | :---------- | :--- |
-| **Project One** | A short description of what it does | [View](#) |
+| **Project One** | it is gonna be our new OS | [View](#) |
 | **Project Two** | A short description of what it does | [View](#) |
 | **Project Three** | A short description of what it does | [View](#) |
  
