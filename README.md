@@ -1,113 +1,180 @@
 <div align="center">
- 
-<img width="1000" height="300" alt="header" src="https://github.com/user-attachments/assets/127d6fad-4f85-4a7f-a468-a2ea02d5f43c" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-light.svg" alt="DJDK2 animated header" width="100%"/>
+</picture>
 
-<br/>
- 
-<img width="300" height="300" alt="avatar" src="https://github.com/user-attachments/assets/0cf35c6b-e454-4cee-b556-3007f7c7fe62" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/avatar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/avatar-light.svg">
+  <img src="assets/avatar-light.svg" alt="DJDK2 avatar" width="190"/>
+</picture>
 
-<br/><br/>
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=520&height=50&lines=Hey%2C+I'm+DJDK2+%F0%9F%A7%A2;Building+cool+things.;One+commit+at+a+time.;Always+shipping+something+new." alt="Typing animation" />
- 
-<br/><br/>
- 
-![Profile Views](https://komarev.com/ghpvc/?username=weaweawea31&style=for-the-badge&color=000000&labelColor=ffffff)
-![Followers](https://img.shields.io/github/followers/weaweawea31?style=for-the-badge&color=000000&labelColor=ffffff)
-![Stars](https://img.shields.io/github/stars/weaweawea31?style=for-the-badge&color=000000&labelColor=ffffff)
- 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
+  <img src="assets/typing-light.svg" alt="Typing intro" width="100%"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=DJDK2&label=PROFILE+VIEWS&style=for-the-badge&color=f0f6fc">
+  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=DJDK2&label=PROFILE+VIEWS&style=for-the-badge&color=0d1117">
+  <img src="https://komarev.com/ghpvc/?username=DJDK2&label=PROFILE+VIEWS&style=for-the-badge&color=0d1117" alt="Profile views" />
+</picture>
+
 </div>
- 
-<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/61291d10-e819-44b3-8f98-31c27310e5e7" />
- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+</picture>
+
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%A7%A2+About+Me" alt="About Me" />
-</div>
- 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=DDDDDD&background=000000FF&center=true&vCenter=true&width=520&height=120&lines=%3E+whoami;DJDK2;%3E+status;Building+cool+things%2C+one+commit+at+a+time." alt="Terminal" />
-</div>
- 
-<br/>
- 
-- 🔭 Currently working on: **Intela**
-- 🌱 Currently learning: **Python, Luau, JavaScript, and Swift**
-- 💬 Ask me about: **Anything**
-- ⚡ Fun fact: **I have a youtube channel**
- 
-<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/82638f8d-4571-4e18-a4a8-639b81fa999c" />
 
- 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack" />
- 
-<br/><br/>
- 
-<img width="1000" height="70" alt="techs" src="https://github.com/user-attachments/assets/11a85dd8-77b4-40b4-80c3-2d85dc1f0f3c" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-about-light.svg">
+  <img src="assets/title-about-light.svg" alt="About me" width="100%"/>
+</picture>
 
- 
-<br/>
- 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
- 
-</div>
- 
-<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/175c5e3d-2936-4218-976f-4c1b1f681680" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+  <img src="assets/terminal-light.svg" alt="Terminal" width="700"/>
+</picture>
 
- 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%93%8A+GitHub+Stats" alt="GitHub Stats" />
- 
-<br/><br/>
- 
-<img src="https://github-readme-stats.vercel.app/api?username=weaweawea31&show_icons=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff&hide_border=true&border_radius=10" alt="GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=weaweawea31&layout=compact&bg_color=000000&title_color=ffffff&text_color=ffffff&hide_border=true&border_radius=10" alt="Top languages" height="170" />
- 
-<br/>
- 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=weaweawea31&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=aaaaaa&dates=aaaaaa&stroke=444444&border=000000" alt="Streak stats" />
- 
-<br/>
- 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=weaweawea31&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&title_color=ffffff" alt="Activity graph" width="95%" />
- 
 </div>
- 
-<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/c8ad49f7-2054-433c-a264-d090ee432264" />
 
- 
+- 🔭 Currently working on: **your project here**
+- 🌱 Currently learning: **your topic here**
+- 💬 Ask me about: **your favorite topics**
+- ⚡ Fun fact: **something about you**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+</picture>
+
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=450&height=45&lines=%F0%9F%9A%80+Featured+Projects" alt="Featured Projects" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-tech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-tech-light.svg">
+  <img src="assets/title-tech-light.svg" alt="Tech stack" width="100%"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/techs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/techs-light.svg">
+  <img src="assets/techs-light.svg" alt="Scrolling tech stack" width="100%"/>
+</picture>
+
 </div>
- 
-<br/>
- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+</picture>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-stats-light.svg">
+  <img src="assets/title-stats-light.svg" alt="GitHub stats" width="100%"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=0d1117&title_color=f0f6fc&icon_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="GitHub stats" height="170"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&hide_border=false&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&hide_border=false&bg_color=ffffff&title_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&hide_border=false&bg_color=ffffff&title_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="Top languages" height="170"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=0d1117&ring=f0f6fc&fire=f0f6fc&currStreakNum=f0f6fc&currStreakLabel=f0f6fc&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d&border=30363d">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=ffffff&ring=0d1117&fire=0d1117&currStreakNum=0d1117&currStreakLabel=0d1117&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=d0d7de">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=ffffff&ring=0d1117&fire=0d1117&currStreakNum=0d1117&currStreakLabel=0d1117&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=d0d7de" alt="Streak stats" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=0d1117&color=f0f6fc&line=f0f6fc&point=f0f6fc&area=true&area_color=f0f6fc&hide_border=true&title_color=f0f6fc">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=ffffff&color=0d1117&line=0d1117&point=0d1117&area=true&area_color=0d1117&hide_border=true&title_color=0d1117">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=ffffff&color=0d1117&line=0d1117&point=0d1117&area=true&area_color=0d1117&hide_border=true&title_color=0d1117" alt="Activity graph" width="95%"/>
+</picture>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+</picture>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-projects-light.svg">
+  <img src="assets/title-projects-light.svg" alt="Featured projects" width="100%"/>
+</picture>
+
+</div>
+
 | Project | Description | Link |
 | :------ | :---------- | :--- |
-| **Project One** | it is gonna be our new OS | [View](#) |
+| **Project One** | A short description of what it does | [View](#) |
 | **Project Two** | A short description of what it does | [View](#) |
 | **Project Three** | A short description of what it does | [View](#) |
- 
-<img width="1000" height="24" alt="divider" src="https://github.com/user-attachments/assets/2b4c47f4-eed2-4c09-8e20-da6669b5ac53" />
- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+</picture>
+
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=1500&color=FFFFFF&background=000000FF&center=true&vCenter=true&width=400&height=45&lines=%F0%9F%93%AB+Let's+Connect" alt="Let's Connect" />
- 
-<br/><br/>
- 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/weaweawea31)
-[![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white)](#)
-[![YouTube](https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@davidking6543w/shorts)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](david.osarumen.izevbokun1@gmail.com)
- 
-<br/>
- 
-<img width="1000" height="140" alt="footer" src="https://github.com/user-attachments/assets/7cdbed89-3920-4e52-8a61-859cdf4099e0" />
- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-connect-light.svg">
+  <img src="assets/title-connect-light.svg" alt="Let's connect" width="100%"/>
+</picture>
+
+<a href="https://github.com/DJDK2"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-f0f6fc?style=for-the-badge&logo=github&logoColor=0d1117">
+  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</picture></a>
+<a href="#"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-f0f6fc?style=for-the-badge&logo=discord&logoColor=0d1117">
+  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=white">
+  <img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</picture></a>
+<a href="#"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/YouTube-f0f6fc?style=for-the-badge&logo=youtube&logoColor=0d1117">
+  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=white">
+  <img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</picture></a>
+<a href="mailto:you@example.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-f0f6fc?style=for-the-badge&logo=gmail&logoColor=0d1117">
+  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white">
+  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer-light.svg" alt="footer" width="100%"/>
+</picture>
+
 </div>
