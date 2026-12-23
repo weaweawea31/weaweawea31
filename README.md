@@ -13,9 +13,9 @@
  
 <br/><br/>
  
-![Profile Views](https://komarev.com/ghpvc/?username=DJDK2&style=for-the-badge&color=000000&labelColor=ffffff)
-![Followers](https://img.shields.io/github/followers/DJDK2?style=for-the-badge&color=000000&labelColor=ffffff)
-![Stars](https://img.shields.io/github/stars/DJDK2?style=for-the-badge&color=000000&labelColor=ffffff)
+![Profile Views](https://komarev.com/ghpvc/?username=weaweawea31&style=for-the-badge&color=000000&labelColor=ffffff)
+![Followers](https://img.shields.io/github/followers/weaweawea31?style=for-the-badge&color=000000&labelColor=ffffff)
+![Stars](https://img.shields.io/github/stars/weaweawea31?style=for-the-badge&color=000000&labelColor=ffffff)
  
 </div>
  
