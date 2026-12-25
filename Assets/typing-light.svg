@@ -1,0 +1,14 @@
+ <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="60" viewBox="0 0 1000 60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace" role="img"><title>Typing intro</title>
+<defs>
+
+</defs>
+<clipPath id="ti0"><rect x="390.8" y="13.3" width="0" height="32.5"><animate attributeName="width" values="0;0;218.4;218.4;0;0" keyTimes="0;0.0318;0.0987;0.2102;0.2118;1" dur="12.56s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#ti0)"><text x="390.8" y="38" font-size="26" font-weight="bold" fill="#0d1117" textLength="218.4" lengthAdjust="spacingAndGlyphs">Hey, I'm DJDK2</text></g>
+<clipPath id="ti1"><rect x="336.2" y="13.3" width="0" height="32.5"><animate attributeName="width" values="0;0;327.6;327.6;0;0" keyTimes="0;0.2381;0.3384;0.4498;0.4514;1" dur="12.56s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#ti1)"><text x="336.2" y="38" font-size="26" font-weight="bold" fill="#0d1117" textLength="327.6" lengthAdjust="spacingAndGlyphs">Building cool things.</text></g>
+<clipPath id="ti2"><rect x="336.2" y="13.3" width="0" height="32.5"><animate attributeName="width" values="0;0;327.6;327.6;0;0" keyTimes="0;0.4777;0.578;0.6895;0.6911;1" dur="12.56s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#ti2)"><text x="336.2" y="38" font-size="26" font-weight="bold" fill="#0d1117" textLength="327.6" lengthAdjust="spacingAndGlyphs">One commit at a time.</text></g>
+<clipPath id="ti3"><rect x="266" y="13.3" width="0" height="32.5"><animate attributeName="width" values="0;0;468;468;0;0" keyTimes="0;0.7174;0.8607;0.9721;0.9737;1" dur="12.56s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#ti3)"><text x="266" y="38" font-size="26" font-weight="bold" fill="#0d1117" textLength="468" lengthAdjust="spacingAndGlyphs">Always shipping something new.</text></g>
+<rect width="3.12" height="27.3" fill="#0d1117"><animate attributeName="x" values="390.8;390.8;609.2;609.2;336.2;336.2;663.8;663.8;336.2;336.2;663.8;663.8;266;266;734;734;390.8;390.8" keyTimes="0;0.0318;0.0987;0.2102;0.2118;0.2381;0.3384;0.4498;0.4514;0.4777;0.578;0.6895;0.6911;0.7174;0.8607;0.9721;0.9737;1" dur="12.56s" repeatCount="indefinite"/><animate attributeName="y" values="15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64;15.64" keyTimes="0;0.0318;0.0987;0.2102;0.2118;0.2381;0.3384;0.4498;0.4514;0.4777;0.578;0.6895;0.6911;0.7174;0.8607;0.9721;0.9737;1" calcMode="discrete" dur="12.56s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/></rect>
+</svg>
