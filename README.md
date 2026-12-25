@@ -1,21 +1,21 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="DJDK2 animated header" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/header-light.svg">
+  <img src="Assets/header-light.svg" alt="DJDK2 animated header" width="100%"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/avatar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/avatar-light.svg">
-  <img src="assets/avatar-light.svg" alt="DJDK2 avatar" width="190"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/avatar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/avatar-light.svg">
+  <img src="Assets/avatar-light.svg" alt="DJDK2 avatar" width="190"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
-  <img src="assets/typing-light.svg" alt="Typing intro" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/typing-light.svg">
+  <img src="Assets/typing-light.svg" alt="Typing intro" width="100%"/>
 </picture>
 
 <picture>
@@ -27,23 +27,23 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/divider-light.svg">
+  <img src="Assets/divider-light.svg" alt="divider" width="100%"/>
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-about-light.svg">
-  <img src="assets/title-about-light.svg" alt="About me" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/title-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/title-about-light.svg">
+  <img src="Assets/title-about-light.svg" alt="About me" width="100%"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img src="assets/terminal-light.svg" alt="Terminal" width="700"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/terminal-light.svg">
+  <img src="Assets/terminal-light.svg" alt="Terminal" width="700"/>
 </picture>
 
 </div>
