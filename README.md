@@ -19,9 +19,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=DJDK2&label=PROFILE+VIEWS&style=for-the-badge&color=f0f6fc">
-  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=DJDK2&label=PROFILE+VIEWS&style=for-the-badge&color=0d1117">
-  <img src="https://komarev.com/ghpvc/?username=DJDK2&label=PROFILE+VIEWS&style=for-the-badge&color=0d1117" alt="Profile views" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=weaweawea31&label=PROFILE+VIEWS&style=for-the-badge&color=f0f6fc">
+  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=weaweawea31&label=PROFILE+VIEWS&style=for-the-badge&color=0d1117">
+  <img src="https://komarev.com/ghpvc/?username=weaweawea31&label=PROFILE+VIEWS&style=for-the-badge&color=0d1117" alt="Profile views" />
 </picture>
 
 </div>
