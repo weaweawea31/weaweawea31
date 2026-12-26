@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace" role="img"><title>LET'S CONNECT</title>
+<defs>
+<clipPath id="tc"><rect x="500" y="0" width="0" height="64"><animate attributeName="x" values="500;357;357;500;500" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="width" values="0;286;286;0;0" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+
+<line x1="60" y1="32" x2="311" y2="32" stroke="#f0f6fc" stroke-opacity="0.15"/>
+<line x1="689" y1="32" x2="940" y2="32" stroke="#f0f6fc" stroke-opacity="0.15"/>
+<line x1="60" y1="32" x2="311" y2="32" stroke="#f0f6fc" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 251">
+  <animate attributeName="stroke-dashoffset" values="0;-291" dur="3s" repeatCount="indefinite"/></line>
+<line x1="689" y1="32" x2="940" y2="32" stroke="#f0f6fc" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 251">
+  <animate attributeName="stroke-dashoffset" values="291;0" dur="3s" repeatCount="indefinite"/></line>
+<g>
+  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/>
+  <text x="327" y="42" font-size="34" fill="#8b949e">[</text>
+  <text x="655" y="42" font-size="34" fill="#8b949e">]</text>
+</g>
+<g clip-path="url(#tc)">
+  <text x="357" y="41" font-size="26" font-weight="bold" fill="#f0f6fc" textLength="286" lengthAdjust="spacing">LET'S CONNECT</text>
+</g>
+
+</svg>

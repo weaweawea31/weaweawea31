@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace" role="img"><title>TECH STACK</title>
+<defs>
+<clipPath id="tc"><rect x="500" y="0" width="0" height="64"><animate attributeName="x" values="500;390;390;500;500" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="width" values="0;220;220;0;0" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+
+<line x1="60" y1="32" x2="344" y2="32" stroke="#0d1117" stroke-opacity="0.15"/>
+<line x1="656" y1="32" x2="940" y2="32" stroke="#0d1117" stroke-opacity="0.15"/>
+<line x1="60" y1="32" x2="344" y2="32" stroke="#0d1117" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 284">
+  <animate attributeName="stroke-dashoffset" values="0;-324" dur="3s" repeatCount="indefinite"/></line>
+<line x1="656" y1="32" x2="940" y2="32" stroke="#0d1117" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 284">
+  <animate attributeName="stroke-dashoffset" values="324;0" dur="3s" repeatCount="indefinite"/></line>
+<g>
+  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/>
+  <text x="360" y="42" font-size="34" fill="#57606a">[</text>
+  <text x="622" y="42" font-size="34" fill="#57606a">]</text>
+</g>
+<g clip-path="url(#tc)">
+  <text x="390" y="41" font-size="26" font-weight="bold" fill="#0d1117" textLength="220" lengthAdjust="spacing">TECH STACK</text>
+</g>
+
+</svg>

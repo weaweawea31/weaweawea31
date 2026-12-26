@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace" role="img"><title>FEATURED PROJECTS</title>
+<defs>
+<clipPath id="tc"><rect x="500" y="0" width="0" height="64"><animate attributeName="x" values="500;313;313;500;500" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="width" values="0;374;374;0;0" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+
+<line x1="60" y1="32" x2="267" y2="32" stroke="#0d1117" stroke-opacity="0.15"/>
+<line x1="733" y1="32" x2="940" y2="32" stroke="#0d1117" stroke-opacity="0.15"/>
+<line x1="60" y1="32" x2="267" y2="32" stroke="#0d1117" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 207">
+  <animate attributeName="stroke-dashoffset" values="0;-247" dur="3s" repeatCount="indefinite"/></line>
+<line x1="733" y1="32" x2="940" y2="32" stroke="#0d1117" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 207">
+  <animate attributeName="stroke-dashoffset" values="247;0" dur="3s" repeatCount="indefinite"/></line>
+<g>
+  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.85;0.93;1" dur="7.0s" repeatCount="indefinite"/>
+  <text x="283" y="42" font-size="34" fill="#57606a">[</text>
+  <text x="699" y="42" font-size="34" fill="#57606a">]</text>
+</g>
+<g clip-path="url(#tc)">
+  <text x="313" y="41" font-size="26" font-weight="bold" fill="#0d1117" textLength="374" lengthAdjust="spacing">FEATURED PROJECTS</text>
+</g>
+
+</svg>
