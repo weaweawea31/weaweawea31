@@ -54,23 +54,23 @@
 - ⚡ Fun fact: **something about you**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/divider-light.svg">
+  <img src="Assets/divider-light.svg" alt="divider" width="100%"/>
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-tech-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-tech-light.svg">
-  <img src="assets/title-tech-light.svg" alt="Tech stack" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/title-tech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/title-tech-light.svg">
+  <img src="Assets/title-tech-light.svg" alt="Tech stack" width="100%"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/techs-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/techs-light.svg">
-  <img src="assets/techs-light.svg" alt="Scrolling tech stack" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/techs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/techs-light.svg">
+  <img src="Assets/techs-light.svg" alt="Scrolling tech stack" width="100%"/>
 </picture>
 
 </div>
