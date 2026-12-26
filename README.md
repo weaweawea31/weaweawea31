@@ -76,17 +76,17 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/divider-light.svg">
+  <img src="Assets/divider-light.svg" alt="divider" width="100%"/>
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-stats-light.svg">
-  <img src="assets/title-stats-light.svg" alt="GitHub stats" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/title-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/title-stats-light.svg">
+  <img src="Assets/title-stats-light.svg" alt="GitHub stats" width="100%"/>
 </picture>
 
 <picture>
@@ -95,37 +95,37 @@
   <img src="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="GitHub stats" height="170"/>
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&hide_border=false&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&hide_border=false&bg_color=ffffff&title_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DJDK2&layout=compact&hide_border=false&bg_color=ffffff&title_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="Top languages" height="170"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=weaweawea31&layout=compact&hide_border=false&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=weaweawea31&layout=compact&hide_border=false&bg_color=ffffff&title_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=weaweawea31&layout=compact&hide_border=false&bg_color=ffffff&title_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="Top languages" height="170"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=0d1117&ring=f0f6fc&fire=f0f6fc&currStreakNum=f0f6fc&currStreakLabel=f0f6fc&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d&border=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=ffffff&ring=0d1117&fire=0d1117&currStreakNum=0d1117&currStreakLabel=0d1117&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=d0d7de">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DJDK2&background=ffffff&ring=0d1117&fire=0d1117&currStreakNum=0d1117&currStreakLabel=0d1117&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=d0d7de" alt="Streak stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=weaweawea31&background=0d1117&ring=f0f6fc&fire=f0f6fc&currStreakNum=f0f6fc&currStreakLabel=f0f6fc&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d&border=30363d">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=weaweawea31&background=ffffff&ring=0d1117&fire=0d1117&currStreakNum=0d1117&currStreakLabel=0d1117&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=d0d7de">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=weaweawea31&background=ffffff&ring=0d1117&fire=0d1117&currStreakNum=0d1117&currStreakLabel=0d1117&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=d0d7de" alt="Streak stats" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=0d1117&color=f0f6fc&line=f0f6fc&point=f0f6fc&area=true&area_color=f0f6fc&hide_border=true&title_color=f0f6fc">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=ffffff&color=0d1117&line=0d1117&point=0d1117&area=true&area_color=0d1117&hide_border=true&title_color=0d1117">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DJDK2&bg_color=ffffff&color=0d1117&line=0d1117&point=0d1117&area=true&area_color=0d1117&hide_border=true&title_color=0d1117" alt="Activity graph" width="95%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=weaweawea31&bg_color=0d1117&color=f0f6fc&line=f0f6fc&point=f0f6fc&area=true&area_color=f0f6fc&hide_border=true&title_color=f0f6fc">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=weaweawea31&bg_color=ffffff&color=0d1117&line=0d1117&point=0d1117&area=true&area_color=0d1117&hide_border=true&title_color=0d1117">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=weaweawea31&bg_color=ffffff&color=0d1117&line=0d1117&point=0d1117&area=true&area_color=0d1117&hide_border=true&title_color=0d1117" alt="Activity graph" width="95%"/>
 </picture>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/divider-light.svg">
+  <img src="Assets/divider-light.svg" alt="divider" width="100%"/>
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-projects-light.svg">
-  <img src="assets/title-projects-light.svg" alt="Featured projects" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/title-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/title-projects-light.svg">
+  <img src="Assets/title-projects-light.svg" alt="Featured projects" width="100%"/>
 </picture>
 
 </div>
@@ -137,20 +137,20 @@
 | **Project Three** | A short description of what it does | [View](#) |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-light.svg" alt="divider" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/divider-light.svg">
+  <img src="Assets/divider-light.svg" alt="divider" width="100%"/>
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-connect-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-connect-light.svg">
-  <img src="assets/title-connect-light.svg" alt="Let's connect" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/title-connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/title-connect-light.svg">
+  <img src="Assets/title-connect-light.svg" alt="Let's connect" width="100%"/>
 </picture>
 
-<a href="https://github.com/DJDK2"><picture>
+<a href="https://github.com/weaweawea31"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-f0f6fc?style=for-the-badge&logo=github&logoColor=0d1117">
   <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -165,16 +165,16 @@
   <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=white">
   <img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
 </picture></a>
-<a href="mailto:you@example.com"><picture>
+<a href="mailto:david.osarumen.izevbokun1@gmail.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-f0f6fc?style=for-the-badge&logo=gmail&logoColor=0d1117">
   <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white">
   <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer-light.svg" alt="footer" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/footer-light.svg">
+  <img src="Assets/footer-light.svg" alt="footer" width="100%"/>
 </picture>
 
 </div>
