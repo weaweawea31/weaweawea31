@@ -90,9 +90,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=0d1117&title_color=f0f6fc&icon_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12">
-  <img src="https://github-readme-stats.vercel.app/api?username=DJDK2&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="GitHub stats" height="170"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=weaweawea31&show_icons=true&hide_border=false&bg_color=0d1117&title_color=f0f6fc&icon_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=weaweawea31&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api?username=weaweawea31&show_icons=true&hide_border=false&bg_color=ffffff&title_color=0d1117&icon_color=0d1117&text_color=24292f&border_color=d0d7de&border_radius=12" alt="GitHub stats" height="170"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=weaweawea31&layout=compact&hide_border=false&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=12">
